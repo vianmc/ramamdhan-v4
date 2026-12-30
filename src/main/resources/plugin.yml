@@ -1,0 +1,44 @@
+name: RamadhanSurvival
+version: 26.4.3
+main: id.ramadhan.survival.RamadhanSurvival
+api-version: '1.21'
+author: RamadhanContent
+description: Plugin khusus 100 Hari Puasa Ramadhan (Sahur 5 makanan -> Puasa, Hard-block makan, Kotak Sumbangan, Chest HUD, Mata Uang, Quest, Sholat Tarawih)
+
+commands:
+  ramadhan:
+    description: Lihat status puasa Ramadhan 100 hari
+    usage: /ramadhan
+  hud:
+    description: Buka Chest HUD status player (dengan head) & mata uang
+    usage: /hud
+  dompet:
+    description: Lihat saldo mata uang & pahala
+    usage: /dompet
+  sholat:
+    description: Melaksanakan sholat wajib di atas sajadah (carpet)
+    usage: /sholat
+  tarawih:
+    description: Melaksanakan sholat Tarawih berjamaah/sendiri di malam hari di atas sajadah
+    usage: /tarawih
+    aliases: [teraweh]
+  mokel:
+    description: Pilihan sengaja membatalkan puasa di tengah hari
+    usage: /mokel
+  quest:
+    description: Kelola & klaim quest Ramadhan (/quest ambil)
+    usage: /quest [ambil]
+  sedekah:
+    description: Quest/aksi sedekah Ramadhan
+    usage: /sedekah
+  takjil:
+    description: Quest/aksi berbagi takjil Ramadhan
+    usage: /takjil
+  setkotak:
+    description: Set chest yang dilihat menjadi Kotak Sumbangan (Sedekah Roti)
+    usage: /setkotak
+    permission: op
+  ramadhanset:
+    description: Command admin untuk mengatur waktu/hari saat syuting
+    usage: /ramadhanset <sahur|puasa|tengahhari|buka|malam|hari|reset>
+    permission: op
