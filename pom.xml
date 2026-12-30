@@ -6,7 +6,7 @@
 
     <groupId>id.ramadhan</groupId>
     <artifactId>RamadhanSurvival</artifactId>
-    <version>26.4.3</version>
+    <version>26.4.1</version>
     <packaging>jar</packaging>
 
     <name>RamadhanSurvival</name>
